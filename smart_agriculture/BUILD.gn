@@ -1,0 +1,41 @@
+# smart_agriculture —— 智慧农业环境监测与设备控制系统
+# 放到 src/applications/sample/wifi-iot/app/smart_agriculture/，
+# 并在 app/BUILD.gn 的 features 里加入 "smart_agriculture:smart_agriculture"。
+
+static_library("smart_agriculture") {
+    sources = [
+        "agri_main.c",          # 入口与任务创建
+        "agri_app.c",           # 应用层：采集-滤波-决策-执行
+        "agri_control.c",       # 阈值、回差、手动/自动、报警
+        "agri_cmd.c",           # 串口/云端指令解析与 JSON 封装
+        "data_filter.c",        # 滑动平均 + 异常值剔除
+        "dht11_decode.c",       # DHT11 帧解析
+        "sensor_dht11.c",       # DHT11 单总线时序
+        "light_convert.c",      # 光照 ADC 换算
+        "sensor_light.c",       # 光照 ADC 采集
+        "actuator.c",           # PWM 风扇/补光、报警灯、蜂鸣器、按键、OLED 页面
+        "oled_ssd1306.c",       # SSD1306 OLED 驱动（HiHope，Apache-2.0）
+        "line_assembler.c",     # 串口按行切分
+        "uart_link.c",          # UART1 上位机链路
+        "wifi_sta.c",           # Wi-Fi STA 联网
+        "mqtt_cloud.c",         # MQTT 上云
+        "port_ohos.c",          # CMSIS-RTOS2 适配
+    ]
+
+    include_dirs = [
+        "./",
+        "//utils/native/lite/include",
+        "//device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/include",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include",
+        "//foundation/communication/wifi_lite/interfaces/wifiservice",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/third_party/paho.mqtt.c/include/mqtt",
+        "//third_party/cJSON",
+    ]
+
+    defines = [
+        "WITH_LWIP",                # 使用 lwIP 协议栈的 socket 定义
+        "AGRI_MQTT_NEED_YIELD",     # SDK 版 libmqtt 需要周期调用 MQTTClient_yield 驱动心跳
+    ]
+}

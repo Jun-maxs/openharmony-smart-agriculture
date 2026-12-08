@@ -1,0 +1,53 @@
+
+===== Smart Agriculture (OpenHarmony / Hi3861) =====
+[APP] init done: tick=500ms dht11=2000ms telemetry=5000ms
+[DATA] T=26.5C H=62.3% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connecting tcp://127.0.0.1:1883 as agri-6960
+[MQTT] connected, keepalive=60s, subscribed agri/agri-6960/cmd (QoS1)
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":1,"temp":26.5,"hum":62.3,"light":72,"lux":69,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[DATA] T=26.5C H=61.8% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.5C H=61.8% L=72%(66lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[FILTER] light spike dropped: 20%
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":2,"temp":26.5,"hum":61.8,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[DATA] T=26.5C H=61.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[FILTER] outlier dropped: T=26.2 H=95.0
+[DATA] T=26.4C H=61.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connection lost: unknown
+[MQTT] reconnect in 1000 ms
+[MQTT] connecting tcp://127.0.0.1:1883 as agri-6960
+[MQTT] connect failed rc=-1
+[MQTT] reconnect in 2000 ms
+[DATA] T=26.4C H=62.0% L=72%(68lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connecting tcp://127.0.0.1:1883 as agri-6960
+[MQTT] connect failed rc=-1
+[MQTT] reconnect in 4000 ms
+[DHT11] read error CHECKSUM (1 in a row)
+[DATA] T=26.4C H=62.0% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.4C H=61.8% L=73%(71lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connecting tcp://127.0.0.1:1883 as agri-6960
+[MQTT] connect failed rc=-1
+[MQTT] reconnect in 8000 ms
+[FILTER] outlier dropped: T=45.0 H=62.3
+[DATA] T=26.4C H=62.0% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.4C H=62.1% L=72%(67lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.4C H=62.3% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.6C H=62.1% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connecting tcp://127.0.0.1:1883 as agri-6960
+[MQTT] connected, keepalive=60s, subscribed agri/agri-6960/cmd (QoS1)
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":3,"temp":26.6,"hum":62.1,"light":72,"lux":67,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[DATA] T=27.0C H=62.3% L=72%(66lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=27.6C H=62.5% L=71%(65lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=28.4C H=63.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":4,"temp":28.4,"hum":63.7,"light":72,"lux":69,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[DATA] T=29.4C H=65.9% L=73%(71lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[FILTER] light spike dropped: 42%
+[FILTER] light spike dropped: 26%
+[ALARM] LIGHT_LOW  T=30.3 H=69.0 L=11%
+[DATA] T=30.3C H=69.0% L=11%(1lx) FAN=43% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[MQTT] >> agri/agri-6960/event {"dev":"agri-6960","event":"LIGHT_LOW","temp":30.3,"hum":69.0,"light":11}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":5,"temp":30.3,"hum":69.0,"light":12,"lux":1,"fan":43,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+[DATA] T=31.2C H=73.0% L=12%(1lx) FAN=54% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[DATA] T=32.1C H=77.0% L=12%(1lx) FAN=65% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[DATA] T=33.0C H=80.0% L=12%(1lx) FAN=76% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":6,"temp":33.0,"hum":80.0,"light":12,"lux":1,"fan":76,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+19:28:08 [test] kill -9 device

@@ -1,0 +1,15 @@
+# 仿真剧本：<秒> <动作> [参数]
+3  UART HELP
+6  UART GET
+15 OLED build/oled_normal.txt
+18 KEY
+20 KEY
+36 OLED build/oled_alarm.txt
+50 UART FAN 80
+51.5 OLED build/oled_manual.txt
+53 UART MODE AUTO
+56 UART TH temp_high 28
+58 UART XYZ 1
+70 OLED build/oled_dhtfail.txt
+78 UART GET
+80 END
