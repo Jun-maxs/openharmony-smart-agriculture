@@ -59,7 +59,7 @@
 #define AGRI_WIFI_PWD          "12345678"
 #endif
 #ifndef AGRI_MQTT_URI
-#define AGRI_MQTT_URI          "tcp://broker.emqx.io:1883"
+#define AGRI_MQTT_URI          "tcp://broker.hivemq.com:1883"
 #endif
 #define AGRI_DEVICE_ID         "agri-6960"      /* 设备编号，也是主题中间段 */
 #define AGRI_MQTT_KEEPALIVE    60               /* 心跳 60s，broker 1.5 倍无报文判离线 */

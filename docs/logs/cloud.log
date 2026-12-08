@@ -1,32 +1,32 @@
-2026-12-08T19:26:00+0800 agri/agri-6960/status online
-2026-12-08T19:26:00+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":1,"temp":26.5,"hum":62.3,"light":71,"lux":66,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:05+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":2,"temp":26.5,"hum":61.7,"light":72,"lux":70,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:10+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":3,"temp":26.4,"hum":62.0,"light":72,"lux":70,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:15+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":4,"temp":26.4,"hum":62.0,"light":72,"lux":69,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:20+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":5,"temp":26.4,"hum":62.3,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:24+0800 agri/agri-6960/cmd {"id":101,"get":true}
-2026-12-08T19:26:25+0800 agri/agri-6960/ack {"id":101,"result":"ok","msg":"T=27.0C H=62.3% L=72%(67lx) FAN=0% FILL=0% MODE=auto ALARM=NONE"}
-2026-12-08T19:26:26+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":6,"temp":27.6,"hum":62.6,"light":71,"lux":65,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:31+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":7,"temp":29.4,"hum":66.0,"light":70,"lux":62,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:26:32+0800 agri/agri-6960/event {"dev":"agri-6960","event":"LIGHT_LOW","temp":30.3,"hum":69.1,"light":11}
-2026-12-08T19:26:36+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":8,"temp":32.1,"hum":77.0,"light":12,"lux":1,"fan":65,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
-2026-12-08T19:26:41+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":9,"temp":34.0,"hum":82.2,"light":13,"lux":1,"fan":88,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
-2026-12-08T19:26:44+0800 agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
-2026-12-08T19:26:44+0800 agri/agri-6960/ack {"id":102,"result":"ok","msg":"mode=manual fan=100% fill=60%"}
-2026-12-08T19:26:44+0800 agri/agri-6960/event {"dev":"agri-6960","event":"TEMP_HIGH","temp":35.4,"hum":83.7,"light":12}
-2026-12-08T19:26:46+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":10,"temp":35.8,"hum":83.3,"light":12,"lux":1,"fan":100,"fill":60,"mode":"manual","alarm":"TEMP_HIGH|LIGHT_LOW"}
-2026-12-08T19:26:49+0800 agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
-2026-12-08T19:26:52+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":11,"temp":36.0,"hum":81.3,"light":71,"lux":63,"fan":80,"fill":60,"mode":"manual","alarm":"TEMP_HIGH"}
-2026-12-08T19:26:53+0800 agri/agri-6960/cmd {"id":103,"mode":"auto"}
-2026-12-08T19:26:54+0800 agri/agri-6960/ack {"id":103,"result":"ok","msg":"mode=auto fan=100% fill=0%"}
-2026-12-08T19:26:56+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":12,"temp":35.8,"hum":75.1,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
-2026-12-08T19:26:58+0800 agri/agri-6960/cmd {"id":104,"fan":150}
-2026-12-08T19:26:59+0800 agri/agri-6960/ack {"id":104,"result":"error","msg":"fan must be 0-100"}
-2026-12-08T19:27:02+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":13,"temp":35.1,"hum":70.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
-2026-12-08T19:27:07+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":14,"temp":34.6,"hum":68.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:27:09+0800 agri/agri-6960/event {"dev":"agri-6960","event":"DHT_FAIL","temp":34.6,"hum":68.5,"light":72}
-2026-12-08T19:27:12+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":15,"temp":34.6,"hum":68.5,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"DHT_FAIL"}
-2026-12-08T19:27:17+0800 agri/agri-6960/cmd {"id":105,"mute":true}
-2026-12-08T19:27:17+0800 agri/agri-6960/ack {"id":105,"result":"ok","msg":"mode=auto fan=100% fill=0% beep=muted"}
-2026-12-08T19:27:18+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":16,"temp":34.6,"hum":66.2,"light":72,"lux":67,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
-2026-12-08T19:27:21+0800 agri/agri-6960/status offline
+2026-12-08T20:06:35+0800 agri/agri-6960/status offline
+2026-12-08T20:06:35+0800 agri/agri-6960/status online
+2026-12-08T20:06:36+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":1,"temp":26.5,"hum":61.8,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:06:41+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":2,"temp":26.4,"hum":62.0,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:06:46+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":3,"temp":26.4,"hum":61.8,"light":72,"lux":71,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:06:51+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":4,"temp":26.4,"hum":62.3,"light":72,"lux":69,"fan":0,"fill":0,"mode":"manual","alarm":"NONE"}
+2026-12-08T20:06:55+0800 agri/agri-6960/cmd {"id":101,"get":true}
+2026-12-08T20:06:56+0800 agri/agri-6960/ack {"id":101,"result":"ok","msg":"T=27.0C H=62.3% L=72%(68lx) FAN=0% FILL=0% MODE=auto ALARM=NONE"}
+2026-12-08T20:06:56+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":5,"temp":27.6,"hum":62.5,"light":71,"lux":65,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:07:02+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":6,"temp":29.4,"hum":65.9,"light":71,"lux":63,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:07:03+0800 agri/agri-6960/event {"dev":"agri-6960","event":"LIGHT_LOW","temp":30.3,"hum":69.0,"light":11}
+2026-12-08T20:07:07+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":7,"temp":32.1,"hum":77.0,"light":12,"lux":1,"fan":65,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+2026-12-08T20:07:13+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":8,"temp":34.0,"hum":82.1,"light":13,"lux":1,"fan":88,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+2026-12-08T20:07:14+0800 agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
+2026-12-08T20:07:14+0800 agri/agri-6960/ack {"id":102,"result":"ok","msg":"mode=manual fan=100% fill=60%"}
+2026-12-08T20:07:15+0800 agri/agri-6960/event {"dev":"agri-6960","event":"TEMP_HIGH","temp":35.4,"hum":83.7,"light":12}
+2026-12-08T20:07:16+0800 agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
+2026-12-08T20:07:17+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":9,"temp":35.8,"hum":83.3,"light":12,"lux":1,"fan":100,"fill":60,"mode":"manual","alarm":"TEMP_HIGH|LIGHT_LOW"}
+2026-12-08T20:07:22+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":10,"temp":36.0,"hum":81.3,"light":70,"lux":62,"fan":80,"fill":60,"mode":"manual","alarm":"TEMP_HIGH"}
+2026-12-08T20:07:25+0800 agri/agri-6960/cmd {"id":103,"mode":"auto"}
+2026-12-08T20:07:25+0800 agri/agri-6960/ack {"id":103,"result":"ok","msg":"mode=auto fan=100% fill=0%"}
+2026-12-08T20:07:25+0800 agri/agri-6960/cmd {"id":104,"fan":150}
+2026-12-08T20:07:25+0800 agri/agri-6960/ack {"id":104,"result":"error","msg":"fan must be 0-100"}
+2026-12-08T20:07:27+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":11,"temp":35.8,"hum":75.2,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
+2026-12-08T20:07:32+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":12,"temp":35.1,"hum":70.5,"light":72,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
+2026-12-08T20:07:38+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":13,"temp":34.6,"hum":68.5,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:07:40+0800 agri/agri-6960/event {"dev":"agri-6960","event":"DHT_FAIL","temp":34.6,"hum":68.5,"light":72}
+2026-12-08T20:07:43+0800 agri/agri-6960/cmd {"id":105,"mute":true}
+2026-12-08T20:07:43+0800 agri/agri-6960/ack {"id":105,"result":"ok","msg":"mode=auto fan=100% fill=0% beep=muted"}
+2026-12-08T20:07:43+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":14,"temp":34.6,"hum":68.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"DHT_FAIL"}
+2026-12-08T20:07:48+0800 agri/agri-6960/telemetry {"dev":"agri-6960","seq":15,"temp":27.9,"hum":65.7,"light":72,"lux":66,"fan":60,"fill":0,"mode":"auto","alarm":"NONE"}
+2026-12-08T20:07:52+0800 agri/agri-6960/status offline

@@ -1,117 +1,114 @@
 
 ===== Smart Agriculture (OpenHarmony / Hi3861) =====
 [APP] init done: tick=500ms dht11=2000ms telemetry=5000ms
-[MQTT] connecting tcp://broker.emqx.io:1883 as agri-6960
+[MQTT] connecting tcp://broker.hivemq.com:1883 as agri-6960
 [DATA] T=26.5C H=62.3% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] connected, keepalive=60s, subscribed agri/agri-6960/cmd (QoS1)
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":1,"temp":26.5,"hum":62.3,"light":71,"lux":66,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
 [DATA] T=26.5C H=61.8% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [UART] RX: HELP
 [UART] TX: OK GET | MODE AUTO/MANUAL | FAN 0-100 | LIGHT 0-100 | TH <name> <v> | MUTE
 [DATA] T=26.5C H=61.8% L=72%(66lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [FILTER] light spike dropped: 20%
-[UART] RX: GET
-[UART] TX: OK T=26.5C H=61.8% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] connected, keepalive=60s, subscribed agri/agri-6960/cmd (QoS1)
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":1,"temp":26.5,"hum":61.8,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
 [DATA] T=26.5C H=61.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":2,"temp":26.5,"hum":61.7,"light":72,"lux":70,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[UART] RX: GET
+[UART] TX: OK T=26.5C H=61.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [FILTER] outlier dropped: T=26.2 H=95.0
 [DATA] T=26.4C H=61.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [DATA] T=26.4C H=62.0% L=72%(68lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":3,"temp":26.4,"hum":62.0,"light":72,"lux":70,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":2,"temp":26.4,"hum":62.0,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
 [DHT11] read error CHECKSUM (1 in a row)
 [DATA] T=26.4C H=62.0% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [DATA] T=26.4C H=61.8% L=73%(71lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":3,"temp":26.4,"hum":61.8,"light":72,"lux":71,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
 [FILTER] outlier dropped: T=45.0 H=62.3
 [DATA] T=26.4C H=62.0% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":4,"temp":26.4,"hum":62.0,"light":72,"lux":69,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[DATA] T=26.4C H=62.1% L=72%(67lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [KEY] mode -> manual
-[DATA] T=26.4C H=62.1% L=72%(67lx) FAN=0% FILL=0% MODE=manual ALARM=NONE
+[DATA] T=26.4C H=62.3% L=72%(69lx) FAN=0% FILL=0% MODE=manual ALARM=NONE
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":4,"temp":26.4,"hum":62.3,"light":72,"lux":69,"fan":0,"fill":0,"mode":"manual","alarm":"NONE"}
 [KEY] mode -> auto
-[DATA] T=26.4C H=62.3% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":5,"temp":26.4,"hum":62.3,"light":72,"lux":68,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-[DATA] T=26.7C H=62.1% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=26.6C H=62.1% L=72%(69lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [DATA] T=27.0C H=62.3% L=72%(66lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
 [MQTT] << agri/agri-6960/cmd {"id":101,"get":true}
-[CLOUD] cmd id=101 -> T=27.0C H=62.3% L=72%(67lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/ack {"id":101,"result":"ok","msg":"T=27.0C H=62.3% L=72%(67lx) FAN=0% FILL=0% MODE=auto ALARM=NONE"}
-[DATA] T=27.6C H=62.6% L=71%(65lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":6,"temp":27.6,"hum":62.6,"light":71,"lux":65,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[CLOUD] cmd id=101 -> T=27.0C H=62.3% L=72%(68lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] >> agri/agri-6960/ack {"id":101,"result":"ok","msg":"T=27.0C H=62.3% L=72%(68lx) FAN=0% FILL=0% MODE=auto ALARM=NONE"}
+[DATA] T=27.6C H=62.5% L=71%(65lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":5,"temp":27.6,"hum":62.5,"light":71,"lux":65,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
 [DATA] T=28.4C H=63.7% L=72%(70lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[DATA] T=29.4C H=66.0% L=72%(71lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
-[FILTER] light spike dropped: 41%
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":7,"temp":29.4,"hum":66.0,"light":70,"lux":62,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
-[FILTER] light spike dropped: 25%
-[ALARM] LIGHT_LOW  T=30.3 H=69.1 L=11%
-[DATA] T=30.3C H=69.1% L=11%(1lx) FAN=43% FILL=100% MODE=auto ALARM=LIGHT_LOW
-[MQTT] >> agri/agri-6960/event {"dev":"agri-6960","event":"LIGHT_LOW","temp":30.3,"hum":69.1,"light":11}
-[DATA] T=31.2C H=73.1% L=12%(1lx) FAN=54% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[DATA] T=29.4C H=65.9% L=73%(71lx) FAN=0% FILL=0% MODE=auto ALARM=NONE
+[FILTER] light spike dropped: 42%
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":6,"temp":29.4,"hum":65.9,"light":71,"lux":63,"fan":0,"fill":0,"mode":"auto","alarm":"NONE"}
+[FILTER] light spike dropped: 26%
+[ALARM] LIGHT_LOW  T=30.3 H=69.0 L=11%
+[DATA] T=30.3C H=69.0% L=11%(1lx) FAN=43% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[MQTT] >> agri/agri-6960/event {"dev":"agri-6960","event":"LIGHT_LOW","temp":30.3,"hum":69.0,"light":11}
+[DATA] T=31.2C H=73.0% L=12%(1lx) FAN=54% FILL=100% MODE=auto ALARM=LIGHT_LOW
 [DATA] T=32.1C H=77.0% L=12%(1lx) FAN=65% FILL=100% MODE=auto ALARM=LIGHT_LOW
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":8,"temp":32.1,"hum":77.0,"light":12,"lux":1,"fan":65,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":7,"temp":32.1,"hum":77.0,"light":12,"lux":1,"fan":65,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
 [DATA] T=33.0C H=80.0% L=12%(1lx) FAN=76% FILL=100% MODE=auto ALARM=LIGHT_LOW
-[DATA] T=34.0C H=82.2% L=13%(1lx) FAN=88% FILL=100% MODE=auto ALARM=LIGHT_LOW
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":9,"temp":34.0,"hum":82.2,"light":13,"lux":1,"fan":88,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
+[DATA] T=34.0C H=82.1% L=13%(1lx) FAN=88% FILL=100% MODE=auto ALARM=LIGHT_LOW
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":8,"temp":34.0,"hum":82.1,"light":13,"lux":1,"fan":88,"fill":100,"mode":"auto","alarm":"LIGHT_LOW"}
 [DATA] T=34.8C H=83.5% L=13%(1lx) FAN=97% FILL=100% MODE=auto ALARM=LIGHT_LOW
 [MQTT] << agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
 [CLOUD] cmd id=102 -> mode=manual fan=100% fill=60%
+[MQTT] >> agri/agri-6960/ack {"id":102,"result":"ok","msg":"mode=manual fan=100% fill=60%"}
 [ALARM] TEMP_HIGH  T=35.4 H=83.7 L=12%
 [DATA] T=35.4C H=83.7% L=12%(1lx) FAN=100% FILL=60% MODE=manual ALARM=TEMP_HIGH|LIGHT_LOW
-[MQTT] >> agri/agri-6960/ack {"id":102,"result":"ok","msg":"mode=manual fan=100% fill=60%"}
 [MQTT] >> agri/agri-6960/event {"dev":"agri-6960","event":"TEMP_HIGH","temp":35.4,"hum":83.7,"light":12}
-[DATA] T=35.8C H=83.3% L=12%(1lx) FAN=100% FILL=60% MODE=manual ALARM=TEMP_HIGH|LIGHT_LOW
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":10,"temp":35.8,"hum":83.3,"light":12,"lux":1,"fan":100,"fill":60,"mode":"manual","alarm":"TEMP_HIGH|LIGHT_LOW"}
-[DATA] T=36.0C H=82.8% L=13%(1lx) FAN=100% FILL=60% MODE=manual ALARM=TEMP_HIGH|LIGHT_LOW
 [MQTT] << agri/agri-6960/cmd {"id":102,"mode":"manual","fan":100,"fill":60}
 [MQTT] duplicate cmd id=102 ignored
-[FILTER] light spike dropped: 44%
-[FILTER] light spike dropped: 57%
+[DATA] T=35.8C H=83.3% L=12%(1lx) FAN=100% FILL=60% MODE=manual ALARM=TEMP_HIGH|LIGHT_LOW
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":9,"temp":35.8,"hum":83.3,"light":12,"lux":1,"fan":100,"fill":60,"mode":"manual","alarm":"TEMP_HIGH|LIGHT_LOW"}
+[DATA] T=36.0C H=82.8% L=13%(1lx) FAN=100% FILL=60% MODE=manual ALARM=TEMP_HIGH|LIGHT_LOW
+[FILTER] light spike dropped: 43%
+[FILTER] light spike dropped: 56%
 [UART] RX: FAN 80
 [UART] TX: OK mode=manual fan=80% fill=60%
 [DATA] T=36.0C H=81.3% L=70%(60lx) FAN=80% FILL=60% MODE=manual ALARM=TEMP_HIGH
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":11,"temp":36.0,"hum":81.3,"light":71,"lux":63,"fan":80,"fill":60,"mode":"manual","alarm":"TEMP_HIGH"}
-[DATA] T=36.0C H=79.4% L=71%(63lx) FAN=80% FILL=60% MODE=manual ALARM=TEMP_HIGH
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":10,"temp":36.0,"hum":81.3,"light":70,"lux":62,"fan":80,"fill":60,"mode":"manual","alarm":"TEMP_HIGH"}
+[DATA] T=36.0C H=79.5% L=71%(63lx) FAN=80% FILL=60% MODE=manual ALARM=TEMP_HIGH
 [UART] RX: MODE AUTO
 [UART] TX: OK mode=auto fan=80% fill=60%
 [MQTT] << agri/agri-6960/cmd {"id":103,"mode":"auto"}
 [CLOUD] cmd id=103 -> mode=auto fan=100% fill=0%
-[DATA] T=35.9C H=77.3% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
 [MQTT] >> agri/agri-6960/ack {"id":103,"result":"ok","msg":"mode=auto fan=100% fill=0%"}
+[MQTT] << agri/agri-6960/cmd {"id":104,"fan":150}
+[CLOUD] bad command: fan must be 0-100
+[DATA] T=35.9C H=77.4% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
+[MQTT] >> agri/agri-6960/ack {"id":104,"result":"error","msg":"fan must be 0-100"}
 [UART] RX: TH temp_high 28
 [UART] TX: OK temp_high=28.0 mode=auto fan=100% fill=0%
-[DATA] T=35.8C H=75.1% L=73%(71lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":12,"temp":35.8,"hum":75.1,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
+[DATA] T=35.8C H=75.2% L=73%(71lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":11,"temp":35.8,"hum":75.2,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
 [UART] RX: XYZ 1
 [UART] TX: ERR unknown command 'xyz', send HELP
 [DATA] T=35.5C H=72.8% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
-[MQTT] << agri/agri-6960/cmd {"id":104,"fan":150}
-[CLOUD] bad command: fan must be 0-100
-[MQTT] >> agri/agri-6960/ack {"id":104,"result":"error","msg":"fan must be 0-100"}
 [DATA] T=35.1C H=70.5% L=73%(71lx) FAN=100% FILL=0% MODE=auto ALARM=TEMP_HIGH
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":13,"temp":35.1,"hum":70.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":12,"temp":35.1,"hum":70.5,"light":72,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"TEMP_HIGH"}
 [DATA] T=34.6C H=68.5% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
 [DHT11] read error NO_RESPONSE (1 in a row)
 [DATA] T=34.6C H=68.5% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
 [DHT11] read error NO_RESPONSE (2 in a row)
 [DATA] T=34.6C H=68.5% L=73%(71lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":14,"temp":34.6,"hum":68.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":13,"temp":34.6,"hum":68.5,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
 [DHT11] read error NO_RESPONSE (3 in a row)
 [ALARM] DHT_FAIL  T=34.6 H=68.5 L=72%
 [DATA] T=34.6C H=68.5% L=72%(68lx) FAN=100% FILL=0% MODE=auto ALARM=DHT_FAIL
 [MQTT] >> agri/agri-6960/event {"dev":"agri-6960","event":"DHT_FAIL","temp":34.6,"hum":68.5,"light":72}
 [DHT11] read error NO_RESPONSE (4 in a row)
 [DATA] T=34.6C H=68.5% L=72%(67lx) FAN=100% FILL=0% MODE=auto ALARM=DHT_FAIL
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":15,"temp":34.6,"hum":68.5,"light":73,"lux":71,"fan":100,"fill":0,"mode":"auto","alarm":"DHT_FAIL"}
-[DHT11] read error NO_RESPONSE (5 in a row)
-[DATA] T=34.6C H=68.5% L=72%(71lx) FAN=100% FILL=0% MODE=auto ALARM=DHT_FAIL
-[DHT11] recovered
-[FILTER] outlier dropped: T=28.0 H=65.8
-[DATA] T=34.6C H=67.2% L=72%(68lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
-[FILTER] outlier dropped: T=27.7 H=65.5
-[DATA] T=34.6C H=66.2% L=72%(66lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
 [MQTT] << agri/agri-6960/cmd {"id":105,"mute":true}
 [CLOUD] cmd id=105 -> mode=auto fan=100% fill=0% beep=muted
 [MQTT] >> agri/agri-6960/ack {"id":105,"result":"ok","msg":"mode=auto fan=100% fill=0% beep=muted"}
-[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":16,"temp":34.6,"hum":66.2,"light":72,"lux":67,"fan":100,"fill":0,"mode":"auto","alarm":"NONE"}
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":14,"temp":34.6,"hum":68.5,"light":72,"lux":70,"fan":100,"fill":0,"mode":"auto","alarm":"DHT_FAIL"}
+[DHT11] read error NO_RESPONSE (5 in a row)
+[DATA] T=34.6C H=68.5% L=72%(71lx) FAN=100% FILL=0% MODE=auto ALARM=DHT_FAIL
+[DHT11] recovered, filter restarted
+[DATA] T=28.0C H=65.8% L=72%(68lx) FAN=40% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=27.9C H=65.7% L=72%(66lx) FAN=60% FILL=0% MODE=auto ALARM=NONE
+[MQTT] >> agri/agri-6960/telemetry {"dev":"agri-6960","seq":15,"temp":27.9,"hum":65.7,"light":72,"lux":66,"fan":60,"fill":0,"mode":"auto","alarm":"NONE"}
 [UART] RX: GET
-[UART] TX: OK T=34.6C H=66.2% L=72%(70lx) FAN=100% FILL=0% MODE=auto ALARM=NONE
-[DATA] T=27.7C H=65.5% L=72%(69lx) FAN=60% FILL=0% MODE=auto ALARM=NONE
-[SIM] finished at t=80.6s
+[UART] TX: OK T=27.9C H=65.7% L=72%(70lx) FAN=60% FILL=0% MODE=auto ALARM=NONE
+[DATA] T=27.8C H=65.5% L=72%(69lx) FAN=60% FILL=0% MODE=auto ALARM=NONE
+[SIM] finished at t=80.4s

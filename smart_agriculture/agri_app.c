@@ -61,7 +61,11 @@ static int SampleDht11(void)
         return g_dhtEverOk && g_dhtFailRun < AGRI_DHT11_FAIL_LIMIT;
     }
     if (g_dhtFailRun >= AGRI_DHT11_FAIL_LIMIT) {
-        printf("[DHT11] recovered\r\n");
+        /* 故障期间环境可能已经变化，旧窗口里的值不再可信：清空窗口，用恢复后的第一个样本重新起算，
+         * 否则新值会被当成异常值连续剔除，读数滞后 3 个采样周期 */
+        FilterInit(&g_fTemp, AGRI_TEMP_WINDOW, AGRI_TEMP_MAX_STEP);
+        FilterInit(&g_fHum, AGRI_HUM_WINDOW, AGRI_HUM_MAX_STEP);
+        printf("[DHT11] recovered, filter restarted\r\n");
     }
     g_dhtFailRun = 0;
     g_dhtEverOk = 1;

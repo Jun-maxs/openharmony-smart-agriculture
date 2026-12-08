@@ -22,14 +22,16 @@ all: test sim
 $(OUT):
 	mkdir -p $(OUT)
 
-$(OUT)/unit_tests: $(PURE) tests/test_main.c | $(OUT)
-	$(CC) $(CFLAGS) $(INC) $^ -lm -o $@
+HDRS    := $(wildcard smart_agriculture/*.h host/*.h third_party/cJSON/*.h)
+
+$(OUT)/unit_tests: $(PURE) tests/test_main.c $(HDRS) | $(OUT)
+	$(CC) $(CFLAGS) $(INC) $(filter %.c,$^) -lm -o $@
 
 test: $(OUT)/unit_tests
 	./$(OUT)/unit_tests
 
-$(OUT)/agri_sim: $(SIM_SRC) | $(OUT)
-	$(CC) $(CFLAGS) $(INC) $(SIM_DEFS) $^ -lpaho-mqtt3c -lpthread -lm -o $@
+$(OUT)/agri_sim: $(SIM_SRC) $(HDRS) | $(OUT)
+	$(CC) $(CFLAGS) $(INC) $(SIM_DEFS) $(filter %.c,$^) -lpaho-mqtt3c -lpthread -lm -o $@
 
 sim: $(OUT)/agri_sim
 
